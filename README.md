@@ -56,11 +56,13 @@ Other folders (e.g., exploratory analysis, correlation studies, maps) were used 
 ### 🔹 Step 1: Go to the main folder
 
 All experiments are located in:
+``` your tree 
 experimento/
 ├── Temperatura Alta/
 ├── Temperatura Media/
 ├── Temperatura Baja/
 ├── Precipitación/
+```
 
 ---
 
